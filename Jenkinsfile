@@ -8,7 +8,7 @@ pipeline {
     stages {
         stage('Clone') {
             steps {
-                git 'https://github.com/ashokitschool/maven-web-app.git'
+                git branch: 'develop', url: 'https://github.com/Sunil9756/Jenkins_maven_project.git'
             }
         }
          stage('Build') {
